@@ -12,3 +12,8 @@ $ mix test test/lol/foo.exs:34
 $ iex -S mix # console
 
 $ mix phoenix.server
+
+
+$ mix phoenix.gen.html Post posts title:string content:text 
+$ mix ecto.migrate
+
