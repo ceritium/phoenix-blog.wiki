@@ -1,4 +1,4 @@
-Welcome to the phoenix-blog wiki!
+Notes for development
 
 ```
 $ mix phoenix.new blog  # create project
