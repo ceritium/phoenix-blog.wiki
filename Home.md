@@ -14,6 +14,9 @@ $ iex -S mix # console
 $ mix phoenix.server
 
 
+# Generators
 $ mix phoenix.gen.html Post posts title:string content:text 
+$ mix phoenix.gen.html Admin.Post posts title:string content:text # With namespace
+
 $ mix ecto.migrate
 
