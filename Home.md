@@ -25,3 +25,9 @@ $ mix ecto.rollback
 # Routes
 $ mix phoenix.routes
 
+# Fake data
+file: mix.exs  `{:faker, "~> 0.5", only: [:test, :dev]}`
+$ mix deps.get
+
+
+
