@@ -1,1 +1,13 @@
 Welcome to the phoenix-blog wiki!
+
+```
+$ mix phoenix.new blog  # create project
+$ mix ecto.create # db create
+
+# run tests
+$ mix test
+$ mix test test/lol/foo.exs
+$ mix test test/lol/foo.exs:34
+
+$ iex -S mix # console
+$ 
