@@ -18,5 +18,7 @@ $ mix phoenix.server
 $ mix phoenix.gen.html Post posts title:string content:text 
 $ mix phoenix.gen.html Admin.Post posts title:string content:text # With namespace
 
+# Migrations
 $ mix ecto.migrate
+$ mix ecto.rollback
 
