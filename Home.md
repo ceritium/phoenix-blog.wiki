@@ -22,3 +22,6 @@ $ mix phoenix.gen.html Admin.Post posts title:string content:text # With namespa
 $ mix ecto.migrate
 $ mix ecto.rollback
 
+# Routes
+$ mix phoenix.routes
+
