@@ -10,4 +10,5 @@ $ mix test test/lol/foo.exs
 $ mix test test/lol/foo.exs:34
 
 $ iex -S mix # console
-$ 
+
+$ mix phoenix.server
