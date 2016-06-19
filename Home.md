@@ -29,5 +29,12 @@ $ mix phoenix.routes
 file: mix.exs  `{:faker, "~> 0.5", only: [:test, :dev]}`
 $ mix deps.get
 
+# Seeds
+mix run priv/repo/seeds.exs
+
+
+# Delete all posts
+$ Blog.Repo.delete_all(Post)
+
 
 
